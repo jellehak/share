@@ -1,0 +1,20 @@
+{
+  "name": "share",
+  "version": "1.0.0",
+  "description": "Simple file sharing server",
+  "main": "share.js",
+  "bin": {
+    "share": "./share.js"
+  },
+  "scripts": {
+    "start": "node share.js"
+  },
+  "keywords": [],
+  "author": "Jelle",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "express": "^5.2.1"
+  }
+}
